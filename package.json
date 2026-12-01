@@ -1,6 +1,10 @@
 {
   "name": "xbox-dashboard",
   "version": "0.0.9-alpha",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kromossomom-debug/decky-xbox-dashboard.git"
+  },
   "description": "The Xbox Series X|S dashboard look for SteamOS Game Mode",
   "type": "module",
   "scripts": {
